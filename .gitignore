@@ -1,5 +1,5 @@
-
 #database
-database/platform.db
+
 */*.db
 
+database/platform.db
