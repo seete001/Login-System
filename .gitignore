@@ -1,4 +1,6 @@
-#database
 
-database/platform.db
+# Ignore database files
+/database/*.db
 
+# Keep database directory
+!/database/.gitkeep
